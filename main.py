@@ -1,6 +1,6 @@
 import os
 
-LINE = "Mommy, I can't sleep yet, I'm the night guard — my stuffed animals elected me!"
+LINE = "I'm not tired, Mama — my eyes are just practicing blinking very, very slow."
 
 
 def main():
